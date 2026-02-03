@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(81, 0, 255);
+}
+.wrapper{
+    user-select: none;
+}
+.wrapper .time{
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 6px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.194);
+    padding: 0 10px;
+}
+.wrapper .time span{
+    width: 100px;
+    text-align: center;
+    font-size: 50px;
+    font-weight: 500;
+    color: #333;
+}
+.time span.colon{
+    width: 10px;
+}
+.time span .ms-colon, .time span .millisecond{
+    color: blueviolet;
+}
+.wrapper .buttons{
+    text-align: center;
+    margin-top: 20px;
+}
+.buttons button{
+    padding: 6px 16px;
+    outline: none;
+    border: none;
+    margin: 0 5px;
+    color: blueviolet;
+    background: white;
+    font-size: 19px;
+    font-weight: 400;
+    border-radius: 4px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.194);
+}
+.buttons button.active, .buttons button.stopActive{
+    opacity: 0.8;
+} 
